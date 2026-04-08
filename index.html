@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Portfolio | Keng va chiroyli ko‘nikmalar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="container nav-container">
+        <div class="logo">✦ AY DEV</div>
+        <ul class="nav-links">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#skills">Ko‘nikmalar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="avatar">
+                <i class="fas fa-feather-alt"></i>
+            </div>
+            <h1>Men <span class="highlight">Samir</span> <br> kreativ dasturchi</h1>
+            <p>Interaktiv, tezkor va zamonaviy veb-tajribalar yarataman. Minimalizm va kuchli dizayn uyg‘unligi.</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-primary">Loyihalarni ko‘rish →</a>
+                <a href="#contact" class="btn btn-outline">Bog‘lanish</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">✨ Tanlangan loyihalar</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-vr-cardboard"></i></div>
+                    <h3>Immersive Studio</h3>
+                    <p>3D interaktiv portfoli va WebGL asosida vizualizatsiya, Three.js bilan qurilgan.</p>
+                    <div class="project-tags">
+                        <span class="tag">Three.js</span>
+                        <span class="tag">Blender</span>
+                        <span class="tag">GSAP</span>
+                    </div>
+                    <a href="#" class="card-link">Loyihaga o‘tish →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-cloud-moon"></i></div>
+                    <h3>WeatherFlow</h3>
+                    <p>Dinamik ob-havo ilovasi, real-time ma'lumot va chiroyli animatsiyalar.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Framer Motion</span>
+                        <span class="tag">OpenWeather</span>
+                    </div>
+                    <a href="#" class="card-link">Loyihaga o‘tish →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI Insight Hub</h3>
+                    <p>Sun’iy intellekt yangiliklari va tahlil platformasi, dark mode bilan.</p>
+                    <div class="project-tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Tailwind</span>
+                        <span class="tag">GPT API</span>
+                    </div>
+                    <a href="#" class="card-link">Loyihaga o‘tish →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ YANGI KATTA VA CHIROYLI KO'NIKMALAR BO'LIMI ============ -->
+    <section id="skills" class="skills-section">
+        <div class="container skills-wrapper">
+            <h2 class="section-title">⚡ Texnik ko'nikmalar</h2>
+            
+            <div class="skills-category">
+                <div class="category-title">
+                    <i class="fas fa-code" style="margin-right: 12px;"></i> Frontend & Dizayn
+                </div>
+                <div class="skills-grid" id="frontendSkills">
+                    <!-- JavaScript orqali to'ldiriladi -->
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <div class="category-title">
+                    <i class="fas fa-server" style="margin-right: 12px;"></i> Backend & Ma'lumotlar
+                </div>
+                <div class="skills-grid" id="backendSkills">
+                    <!-- JavaScript orqali to'ldiriladi -->
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <div class="category-title">
+                    <i class="fas fa-tools" style="margin-right: 12px;"></i> Vositalar va Platformalar
+                </div>
+                <div class="skills-grid" id="toolsSkills">
+                    <!-- JavaScript orqali to'ldiriladi -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">📡 aloqa kanali</h2>
+            <div class="contact-form">
+                <form id="uniqueContactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ismingiz *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email *" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" id="message" placeholder="Xabar yoki loyiha taklifi..." required></textarea>
+                    </div>
+                    <button type="submit">Yuborish <i class="fas fa-paper-plane"></i></button>
+                    <p id="formFeedback" style="margin-top: 24px; font-size:0.9rem; text-align:center;"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-telegram-plane"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+        </div>
+        <p>© 2025 — SamirDev | keng imkoniyatlar, cheksiz kreativlik</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

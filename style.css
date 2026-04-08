@@ -1,0 +1,488 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #0a0a0a;
+            color: #f0f0f0;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ff5e7e;
+            border-radius: 10px;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(10, 10, 10, 0.85);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255, 94, 126, 0.3);
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ff5e7e, #ffb347);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 42px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #e0e0e0;
+            transition: 0.2s;
+            font-size: 1.1rem;
+        }
+
+        .nav-links a:hover {
+            color: #ff5e7e;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 120px 0 100px;
+            text-align: center;
+            background: radial-gradient(circle at 10% 30%, #1e1a2f, #0a0a0a);
+        }
+
+        .avatar {
+            width: 160px;
+            height: 160px;
+            background: linear-gradient(145deg, #ff5e7e, #ffb347);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            box-shadow: 0 25px 40px rgba(255, 94, 126, 0.35);
+        }
+
+        .avatar i {
+            font-size: 4.5rem;
+            color: #0a0a0a;
+        }
+
+        .hero h1 {
+            font-size: 4.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ff5e7e, #ffb347, #ff8c42);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 750px;
+            margin: 0 auto 32px;
+            color: #c0c0c0;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 36px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.25s ease;
+        }
+
+        .btn-primary {
+            background: #ff5e7e;
+            color: #0a0a0a;
+            box-shadow: 0 8px 20px rgba(255, 94, 126, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: #ff3b60;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 2px solid #ffb347;
+            color: #ffb347;
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 179, 71, 0.1);
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 64px;
+            background: linear-gradient(135deg, #ffffff, #ffb347);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* ============ YANGI KATTA VA CHIROYLI KO'NIKMALAR ============ */
+        .skills-section {
+            background: linear-gradient(135deg, #0d0d0d 0%, #0a0a0a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skills-section::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255,94,126,0.1) 0%, transparent 70%);
+            top: -100px;
+            right: -100px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .skills-section::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,179,71,0.08) 0%, transparent 70%);
+            bottom: -150px;
+            left: -150px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .skills-wrapper {
+            position: relative;
+            z-index: 2;
+        }
+
+        .skills-category {
+            margin-bottom: 60px;
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 32px;
+            padding-left: 16px;
+            border-left: 5px solid #ff5e7e;
+            color: #ffb347;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+        }
+
+        /* Asosiy skill karta */
+        .skill-card {
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 32px;
+            padding: 32px 24px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(255, 94, 126, 0.2);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .skill-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 94, 126, 0.1), transparent);
+            transition: left 0.6s;
+        }
+
+        .skill-card:hover::before {
+            left: 100%;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: #ff5e7e;
+            box-shadow: 0 20px 40px rgba(255, 94, 126, 0.25);
+        }
+
+        /* Skill ikonkasi */
+        .skill-icon {
+            font-size: 3.8rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover .skill-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .skill-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        .skill-level {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+
+        .level-bar {
+            flex: 1;
+            height: 8px;
+            background: #2a2a2a;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .level-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #ff5e7e, #ffb347);
+            width: 0%;
+            transition: width 1s ease-out;
+        }
+
+        .level-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #ffb347;
+            min-width: 45px;
+        }
+
+        .skill-description {
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-top: 16px;
+            line-height: 1.4;
+        }
+
+        /* Katta ekranlar uchun maxsus */
+        @media (min-width: 1600px) {
+            .skills-grid {
+                grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+                gap: 35px;
+            }
+            .skill-name {
+                font-size: 2rem;
+            }
+            .skill-icon {
+                font-size: 4.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 24px;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .skill-name {
+                font-size: 1.5rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Loyihalar */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 48px;
+        }
+
+        .project-card {
+            background: #141414;
+            border-radius: 40px;
+            padding: 32px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid rgba(255, 94, 126, 0.2);
+        }
+
+        .project-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 40px -15px rgba(255, 94, 126, 0.25);
+            border-color: #ff5e7e;
+        }
+
+        .project-icon {
+            font-size: 3rem;
+            color: #ffb347;
+            margin-bottom: 24px;
+        }
+
+        .project-card h3 {
+            font-size: 1.9rem;
+            margin-bottom: 16px;
+        }
+
+        .project-card p {
+            color: #b0b0b0;
+            margin-bottom: 24px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .tag {
+            background: #232323;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: #ffb347;
+        }
+
+        .card-link {
+            text-decoration: none;
+            font-weight: 600;
+            color: #ff5e7e;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Aloqa formasi */
+        .contact-form {
+            max-width: 750px;
+            margin: 0 auto;
+            background: #111111;
+            padding: 48px;
+            border-radius: 48px;
+            border: 1px solid rgba(255, 94, 126, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 28px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 18px 24px;
+            background: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 48px;
+            font-family: inherit;
+            font-size: 1rem;
+            color: white;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #ff5e7e;
+            box-shadow: 0 0 0 3px rgba(255, 94, 126, 0.3);
+        }
+
+        button[type="submit"] {
+            background: linear-gradient(95deg, #ff5e7e, #ffb347);
+            color: #0a0a0a;
+            border: none;
+            width: 100%;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button[type="submit"]:hover {
+            transform: scale(1.01);
+            filter: brightness(1.05);
+        }
+
+        footer {
+            background: #050505;
+            color: #aaa;
+            text-align: center;
+            padding: 56px 0 48px;
+            border-top: 1px solid #ff5e7e30;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 36px;
+            margin-bottom: 28px;
+        }
+
+        .social-links a {
+            color: #ccc;
+            font-size: 1.9rem;
+            transition: all 0.2s;
+        }
+
+        .social-links a:hover {
+            color: #ffb347;
+            transform: translateY(-5px);
+        }
